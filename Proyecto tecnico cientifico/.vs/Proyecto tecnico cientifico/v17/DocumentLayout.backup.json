@@ -1,0 +1,271 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rober\\OneDrive\\Desktop\\Proyecto tecnico cientifico\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BEE74A1C-FF04-4242-840E-AA4F76A994DA}|vistas\\vistas.csproj|c:\\users\\rober\\onedrive\\desktop\\proyecto tecnico cientifico\\vistas\\formularios\\frmingresar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEE74A1C-FF04-4242-840E-AA4F76A994DA}|vistas\\vistas.csproj|solutionrelative:vistas\\formularios\\frmingresar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEE74A1C-FF04-4242-840E-AA4F76A994DA}|vistas\\vistas.csproj|c:\\users\\rober\\onedrive\\desktop\\proyecto tecnico cientifico\\vistas\\formularios\\frmempleados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEE74A1C-FF04-4242-840E-AA4F76A994DA}|vistas\\vistas.csproj|solutionrelative:vistas\\formularios\\frmempleados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBC4807C-E08E-4A77-868A-209FF9DA9518}|modelos\\modelos.csproj|c:\\users\\rober\\onedrive\\desktop\\proyecto tecnico cientifico\\modelos\\entidades\\empleados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBC4807C-E08E-4A77-868A-209FF9DA9518}|modelos\\modelos.csproj|solutionrelative:modelos\\entidades\\empleados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEE74A1C-FF04-4242-840E-AA4F76A994DA}|vistas\\vistas.csproj|c:\\users\\rober\\onedrive\\desktop\\proyecto tecnico cientifico\\vistas\\formularios\\frmempleados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BEE74A1C-FF04-4242-840E-AA4F76A994DA}|vistas\\vistas.csproj|solutionrelative:vistas\\formularios\\frmempleados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEE74A1C-FF04-4242-840E-AA4F76A994DA}|vistas\\vistas.csproj|c:\\users\\rober\\onedrive\\desktop\\proyecto tecnico cientifico\\vistas\\formulariosempleados\\frmpaginaprincipalempleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEE74A1C-FF04-4242-840E-AA4F76A994DA}|vistas\\vistas.csproj|solutionrelative:vistas\\formulariosempleados\\frmpaginaprincipalempleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEE74A1C-FF04-4242-840E-AA4F76A994DA}|vistas\\vistas.csproj|c:\\users\\rober\\onedrive\\desktop\\proyecto tecnico cientifico\\vistas\\formularios\\frmingresar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BEE74A1C-FF04-4242-840E-AA4F76A994DA}|vistas\\vistas.csproj|solutionrelative:vistas\\formularios\\frmingresar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBC4807C-E08E-4A77-868A-209FF9DA9518}|modelos\\modelos.csproj|c:\\users\\rober\\onedrive\\desktop\\proyecto tecnico cientifico\\modelos\\entidades\\inicio de sesion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBC4807C-E08E-4A77-868A-209FF9DA9518}|modelos\\modelos.csproj|solutionrelative:modelos\\entidades\\inicio de sesion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEE74A1C-FF04-4242-840E-AA4F76A994DA}|vistas\\vistas.csproj|c:\\users\\rober\\onedrive\\desktop\\proyecto tecnico cientifico\\vistas\\formulariosempleados\\frmgastosempleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BEE74A1C-FF04-4242-840E-AA4F76A994DA}|vistas\\vistas.csproj|solutionrelative:vistas\\formulariosempleados\\frmgastosempleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEE74A1C-FF04-4242-840E-AA4F76A994DA}|vistas\\vistas.csproj|c:\\users\\rober\\onedrive\\desktop\\proyecto tecnico cientifico\\vistas\\formulariosempleados\\frmgastosempleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEE74A1C-FF04-4242-840E-AA4F76A994DA}|vistas\\vistas.csproj|solutionrelative:vistas\\formulariosempleados\\frmgastosempleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEE74A1C-FF04-4242-840E-AA4F76A994DA}|vistas\\vistas.csproj|c:\\users\\rober\\onedrive\\desktop\\proyecto tecnico cientifico\\vistas\\formulariosempleados\\frmpaginaprincipalempleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BEE74A1C-FF04-4242-840E-AA4F76A994DA}|vistas\\vistas.csproj|solutionrelative:vistas\\formulariosempleados\\frmpaginaprincipalempleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEE74A1C-FF04-4242-840E-AA4F76A994DA}|vistas\\vistas.csproj|c:\\users\\rober\\onedrive\\desktop\\proyecto tecnico cientifico\\vistas\\formularios\\frmpaginaprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEE74A1C-FF04-4242-840E-AA4F76A994DA}|vistas\\vistas.csproj|solutionrelative:vistas\\formularios\\frmpaginaprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEE74A1C-FF04-4242-840E-AA4F76A994DA}|vistas\\vistas.csproj|c:\\users\\rober\\onedrive\\desktop\\proyecto tecnico cientifico\\vistas\\formularios\\frmpaginaprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BEE74A1C-FF04-4242-840E-AA4F76A994DA}|vistas\\vistas.csproj|solutionrelative:vistas\\formularios\\frmpaginaprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBC4807C-E08E-4A77-868A-209FF9DA9518}|modelos\\modelos.csproj|c:\\users\\rober\\onedrive\\desktop\\proyecto tecnico cientifico\\modelos\\entidades\\pagina principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBC4807C-E08E-4A77-868A-209FF9DA9518}|modelos\\modelos.csproj|solutionrelative:modelos\\entidades\\pagina principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEE74A1C-FF04-4242-840E-AA4F76A994DA}|vistas\\vistas.csproj|c:\\users\\rober\\onedrive\\desktop\\proyecto tecnico cientifico\\vistas\\formularios\\frmmostrarinventariocomplemento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BEE74A1C-FF04-4242-840E-AA4F76A994DA}|vistas\\vistas.csproj|solutionrelative:vistas\\formularios\\frmmostrarinventariocomplemento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEE74A1C-FF04-4242-840E-AA4F76A994DA}|vistas\\vistas.csproj|C:\\Users\\rober\\OneDrive\\Desktop\\Proyecto tecnico cientifico\\vistas\\formularios\\frmmostrarinventariocafe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEE74A1C-FF04-4242-840E-AA4F76A994DA}|vistas\\vistas.csproj|solutionrelative:vistas\\formularios\\frmmostrarinventariocafe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Empleados.cs",
+              "DocumentMoniker": "C:\\Users\\rober\\OneDrive\\Desktop\\Proyecto tecnico cientifico\\modelos\\entidades\\Empleados.cs",
+              "RelativeDocumentMoniker": "modelos\\entidades\\Empleados.cs",
+              "ToolTip": "C:\\Users\\rober\\OneDrive\\Desktop\\Proyecto tecnico cientifico\\modelos\\entidades\\Empleados.cs",
+              "RelativeToolTip": "modelos\\entidades\\Empleados.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwBoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T20:45:11.615Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmIngresar.cs",
+              "DocumentMoniker": "C:\\Users\\rober\\OneDrive\\Desktop\\Proyecto tecnico cientifico\\vistas\\formularios\\frmIngresar.cs",
+              "RelativeDocumentMoniker": "vistas\\formularios\\frmIngresar.cs",
+              "ToolTip": "C:\\Users\\rober\\OneDrive\\Desktop\\Proyecto tecnico cientifico\\vistas\\formularios\\frmIngresar.cs",
+              "RelativeToolTip": "vistas\\formularios\\frmIngresar.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA1wCAAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T20:42:16.988Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmEmpleados.cs",
+              "DocumentMoniker": "C:\\Users\\rober\\OneDrive\\Desktop\\Proyecto tecnico cientifico\\vistas\\formularios\\frmEmpleados.cs",
+              "RelativeDocumentMoniker": "vistas\\formularios\\frmEmpleados.cs",
+              "ToolTip": "C:\\Users\\rober\\OneDrive\\Desktop\\Proyecto tecnico cientifico\\vistas\\formularios\\frmEmpleados.cs",
+              "RelativeToolTip": "vistas\\formularios\\frmEmpleados.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAASwEYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T21:26:13.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmEmpleados.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\rober\\OneDrive\\Desktop\\Proyecto tecnico cientifico\\vistas\\formularios\\frmEmpleados.cs",
+              "RelativeDocumentMoniker": "vistas\\formularios\\frmEmpleados.cs",
+              "ToolTip": "C:\\Users\\rober\\OneDrive\\Desktop\\Proyecto tecnico cientifico\\vistas\\formularios\\frmEmpleados.cs [Dise\u00F1o]",
+              "RelativeToolTip": "vistas\\formularios\\frmEmpleados.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T21:03:32Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "inicio de sesion.cs",
+              "DocumentMoniker": "C:\\Users\\rober\\OneDrive\\Desktop\\Proyecto tecnico cientifico\\modelos\\entidades\\inicio de sesion.cs",
+              "RelativeDocumentMoniker": "modelos\\entidades\\inicio de sesion.cs",
+              "ToolTip": "C:\\Users\\rober\\OneDrive\\Desktop\\Proyecto tecnico cientifico\\modelos\\entidades\\inicio de sesion.cs",
+              "RelativeToolTip": "modelos\\entidades\\inicio de sesion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T21:03:19.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmGastosEmpleado.cs",
+              "DocumentMoniker": "C:\\Users\\rober\\OneDrive\\Desktop\\Proyecto tecnico cientifico\\vistas\\formulariosEmpleados\\frmGastosEmpleado.cs",
+              "RelativeDocumentMoniker": "vistas\\formulariosEmpleados\\frmGastosEmpleado.cs",
+              "ToolTip": "C:\\Users\\rober\\OneDrive\\Desktop\\Proyecto tecnico cientifico\\vistas\\formulariosEmpleados\\frmGastosEmpleado.cs",
+              "RelativeToolTip": "vistas\\formulariosEmpleados\\frmGastosEmpleado.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwBAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T21:02:04.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmGastosEmpleado.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\rober\\OneDrive\\Desktop\\Proyecto tecnico cientifico\\vistas\\formulariosEmpleados\\frmGastosEmpleado.cs",
+              "RelativeDocumentMoniker": "vistas\\formulariosEmpleados\\frmGastosEmpleado.cs",
+              "ToolTip": "C:\\Users\\rober\\OneDrive\\Desktop\\Proyecto tecnico cientifico\\vistas\\formulariosEmpleados\\frmGastosEmpleado.cs [Dise\u00F1o]",
+              "RelativeToolTip": "vistas\\formulariosEmpleados\\frmGastosEmpleado.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T21:01:57.717Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmPaginaPrincipalEmpleado.cs",
+              "DocumentMoniker": "C:\\Users\\rober\\OneDrive\\Desktop\\Proyecto tecnico cientifico\\vistas\\formulariosEmpleados\\frmPaginaPrincipalEmpleado.cs",
+              "RelativeDocumentMoniker": "vistas\\formulariosEmpleados\\frmPaginaPrincipalEmpleado.cs",
+              "ToolTip": "C:\\Users\\rober\\OneDrive\\Desktop\\Proyecto tecnico cientifico\\vistas\\formulariosEmpleados\\frmPaginaPrincipalEmpleado.cs",
+              "RelativeToolTip": "vistas\\formulariosEmpleados\\frmPaginaPrincipalEmpleado.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAlwDQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T20:59:42.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmPaginaPrincipalEmpleado.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\rober\\OneDrive\\Desktop\\Proyecto tecnico cientifico\\vistas\\formulariosEmpleados\\frmPaginaPrincipalEmpleado.cs",
+              "RelativeDocumentMoniker": "vistas\\formulariosEmpleados\\frmPaginaPrincipalEmpleado.cs",
+              "ToolTip": "C:\\Users\\rober\\OneDrive\\Desktop\\Proyecto tecnico cientifico\\vistas\\formulariosEmpleados\\frmPaginaPrincipalEmpleado.cs [Dise\u00F1o]",
+              "RelativeToolTip": "vistas\\formulariosEmpleados\\frmPaginaPrincipalEmpleado.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T20:59:35.848Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Pagina Principal.cs",
+              "DocumentMoniker": "C:\\Users\\rober\\OneDrive\\Desktop\\Proyecto tecnico cientifico\\modelos\\entidades\\Pagina Principal.cs",
+              "RelativeDocumentMoniker": "modelos\\entidades\\Pagina Principal.cs",
+              "ToolTip": "C:\\Users\\rober\\OneDrive\\Desktop\\Proyecto tecnico cientifico\\modelos\\entidades\\Pagina Principal.cs",
+              "RelativeToolTip": "modelos\\entidades\\Pagina Principal.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T20:43:06.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmPaginaPrincipal.cs",
+              "DocumentMoniker": "C:\\Users\\rober\\OneDrive\\Desktop\\Proyecto tecnico cientifico\\vistas\\formularios\\frmPaginaPrincipal.cs",
+              "RelativeDocumentMoniker": "vistas\\formularios\\frmPaginaPrincipal.cs",
+              "ToolTip": "C:\\Users\\rober\\OneDrive\\Desktop\\Proyecto tecnico cientifico\\vistas\\formularios\\frmPaginaPrincipal.cs",
+              "RelativeToolTip": "vistas\\formularios\\frmPaginaPrincipal.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T20:43:40.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmPaginaPrincipal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\rober\\OneDrive\\Desktop\\Proyecto tecnico cientifico\\vistas\\formularios\\frmPaginaPrincipal.cs",
+              "RelativeDocumentMoniker": "vistas\\formularios\\frmPaginaPrincipal.cs",
+              "ToolTip": "C:\\Users\\rober\\OneDrive\\Desktop\\Proyecto tecnico cientifico\\vistas\\formularios\\frmPaginaPrincipal.cs [Dise\u00F1o]",
+              "RelativeToolTip": "vistas\\formularios\\frmPaginaPrincipal.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T20:43:36.098Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frmMostrarInventarioComplemento.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\rober\\OneDrive\\Desktop\\Proyecto tecnico cientifico\\vistas\\formularios\\frmMostrarInventarioComplemento.cs",
+              "RelativeDocumentMoniker": "vistas\\formularios\\frmMostrarInventarioComplemento.cs",
+              "ToolTip": "C:\\Users\\rober\\OneDrive\\Desktop\\Proyecto tecnico cientifico\\vistas\\formularios\\frmMostrarInventarioComplemento.cs [Dise\u00F1o]",
+              "RelativeToolTip": "vistas\\formularios\\frmMostrarInventarioComplemento.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T20:43:35.28Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmIngresar.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\rober\\OneDrive\\Desktop\\Proyecto tecnico cientifico\\vistas\\formularios\\frmIngresar.cs",
+              "RelativeDocumentMoniker": "vistas\\formularios\\frmIngresar.cs",
+              "ToolTip": "C:\\Users\\rober\\OneDrive\\Desktop\\Proyecto tecnico cientifico\\vistas\\formularios\\frmIngresar.cs [Dise\u00F1o]",
+              "RelativeToolTip": "vistas\\formularios\\frmIngresar.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T20:42:16.099Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "frmmostrarInventarioCafe.cs",
+              "DocumentMoniker": "C:\\Users\\rober\\OneDrive\\Desktop\\Proyecto tecnico cientifico\\vistas\\formularios\\frmmostrarInventarioCafe.cs",
+              "RelativeDocumentMoniker": "vistas\\formularios\\frmmostrarInventarioCafe.cs",
+              "ToolTip": "C:\\Users\\rober\\OneDrive\\Desktop\\Proyecto tecnico cientifico\\vistas\\formularios\\frmmostrarInventarioCafe.cs",
+              "RelativeToolTip": "vistas\\formularios\\frmmostrarInventarioCafe.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAawEIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T21:20:45.224Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
